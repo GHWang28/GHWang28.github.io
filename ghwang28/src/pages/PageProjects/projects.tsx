@@ -84,6 +84,42 @@ const generateProjects = (navigate: NavigateFunction, location: Location): Proje
       ]
     },
     {
+      title: 'Any Last Words?',
+      date: '(06/11/2026) (Ongoing)',
+      type: new Set<IconTypes>(['Game', 'Personal Project', 'Artwork']),
+      imgs: [
+        '/images/any-last-words/table.webp',
+        '/images/any-last-words/answers.webp',
+        '/images/any-last-words/krak.webp',
+      ],
+      body: [
+        'A free online multiplayer word game for 1 to 12 players.',
+        'Name something that fits the prompt before your fuse burns out, or the shotgun on the table goes off.',
+        'Rarer answers pay more.',
+        'Runs in the browser in 2D or 3D, and players on either can join the same room.',
+        <Fragment>
+          {'3D game created with '}
+          <Box component='span' sx={{ color: 'green.main' }}>
+            {'Godot'}
+          </Box>
+          {'. 2D game and server created with '}
+          <Box component='span' sx={{ color: 'green.main' }}>
+            {'TypeScript'}
+          </Box>
+          {'.'}
+        </Fragment>
+      ],
+      buttons: [
+        {
+          text: 'Play Game',
+          icon: <GameControllerIcon />,
+          onClick: () => {
+            window.open('https://anylastwords.io', '_blank')?.focus();
+          }
+        }
+      ]
+    },
+    {
       title: 'Sprite Sheet Generator',
       date: '(23/08/2026)',
       type: new Set<IconTypes>(['Utility']),
